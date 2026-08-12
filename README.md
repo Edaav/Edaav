@@ -30,5 +30,5 @@ After gaining cross-industry experience in process & client management, I am ful
 ---
 
 ### 📫 Connect with Me
-* 💼 **LinkedIn:** [linkedin.com/in/profil-linkin]www.linkedin.com/in/eda-avcuoğlu-7860ba159
-* 📧 **Email:** [email-adresin@example.com]avceda3@gmail.com
+* 💼 **LinkedIn:** www.linkedin.com/in/eda-avcuoğlu-7860ba159
+* 📧 **Email:** avceda3@gmail.com
